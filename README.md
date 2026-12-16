@@ -1,59 +1,77 @@
-FrostCap Teleprompter 1.0.2
-===========================
-A free teleprompter for Windows 10 and 11, by FrostCap Tech.
+<p align="center"><img src="icon.png" width="110" alt="FrostCap Teleprompter icon"></p>
 
-FREE FOR LIFE
-- 100% free, forever. No subscription, no payment, no sign-up.
-- No watermark. Works offline. Your scripts stay on your PC.
+<h1 align="center">FrostCap Teleprompter</h1>
 
-HOW TO INSTALL
-1. Double-click FrostCap-Teleprompter-Setup-1.0.2.exe
-2. If Windows shows "Windows protected your PC", click "More info" and then "Run anyway".
-   This appears for new free software and is safe to skip.
-3. Click Next, accept the terms, choose the folder and click Install.
+<p align="center"><b>A free teleprompter for Windows 10 and 11.</b><br>
+No watermark. No sign-up. No subscription. Works offline.</p>
+
+<p align="center">
+  <a href="https://github.com/lahore3dstudio/frostcap-teleprompter/releases/latest"><b>⬇ Download the latest version</b></a>
+  &nbsp;·&nbsp; <a href="https://frostcaptech.com">frostcaptech.com</a>
+  &nbsp;·&nbsp; <a href="https://www.youtube.com/channel/UC48385f96Y1xlRSCr3qEplg?sub_confirmation=1">YouTube</a>
+</p>
+
+![FrostCap Teleprompter main window](screenshot-main-window.png)
+
+## What it does
+
+Paste your script, press **Start**, and read it while you look straight at the camera. It's made for YouTube videos, tutorials, online classes, presentations and live streams.
+
+- **Paste or open your script.** Open a .txt or Word .docx file, or drop it on the script box.
+- **Smooth auto-scroll** with a speed slider, from slow to fast.
+- **Big, clear text.** Change the font, size, line spacing, text width and colors.
+- **Reading line** with red arrows, and the other lines are dimmed, so you never lose your place.
+- **3, 2, 1 countdown** before it starts.
+- **Mirror mode** and **upside down** for glass teleprompters.
+- **Always on top and see-through window.** Put it right under your webcam.
+- **Full screen** with one key.
+- **Shortcuts that work inside other apps** while the prompter is open, so you can record with FrostCap Recorder and control the prompter at the same time.
+- **Shows your reading time** and word count.
+- **Remembers** your script and settings.
+- Works with any language, including Urdu, Hindi and Arabic.
+
+![The prompter scrolling](screenshot-prompter.png)
+
+## How to install
+
+1. Go to **[Releases](https://github.com/lahore3dstudio/frostcap-teleprompter/releases/latest)** and download **FrostCap-Teleprompter-Setup-1.0.2.exe**.
+2. Double-click it. If Windows shows **"Windows protected your PC"**, click **More info**, then **Run anyway**. This appears for new free software and is safe to skip.
+3. Click **Next**, accept the terms, and click **Install**.
 4. Open FrostCap Teleprompter from the desktop icon or the Start Menu.
 
-HOW TO USE
-1. Paste your script, click Open file, or drop a .txt or Word .docx file on the script box.
-2. Pick the speed, text size, font and colors on the right.
-3. Click Start teleprompter. It counts 3, 2, 1 and starts scrolling.
-4. Put the prompter window near your webcam and read along the reading line.
+## Keyboard shortcuts
 
-SHORTCUTS (in the prompter window)
-- Space             play / pause
-- Up / Down         faster / slower
-- Left              jump back 3 lines
-- Home              go to the start
-- + / -             bigger / smaller text
-- M                 mirror on / off (for glass teleprompters)
-- F or double-click full screen
-- Esc               close
-- Mouse wheel       scroll by hand
+| In the prompter window | |
+|---|---|
+| Space | Play / pause |
+| Up / Down arrow | Faster / slower |
+| Left arrow | Jump back 3 lines |
+| Home | Go to the start |
+| + / - | Bigger / smaller text |
+| M | Mirror on / off |
+| F or double-click | Full screen |
+| Esc | Close the prompter |
+| Mouse wheel | Scroll by hand |
 
-SHORTCUTS THAT WORK INSIDE OTHER APPS (like FrostCap Recorder), while the prompter is open
-- Ctrl+Alt+Space    play / pause
-- Ctrl+Alt+Up       faster
-- Ctrl+Alt+Down     slower
-- Ctrl+Alt+Left     jump back
+| Inside other apps, while the prompter is open | |
+|---|---|
+| Ctrl+Alt+Space | Play / pause |
+| Ctrl+Alt+Up / Down | Faster / slower |
+| Ctrl+Alt+Left | Jump back |
 
-UNINSTALL
-Windows Settings > Apps > FrostCap Teleprompter > Uninstall.
+![Mirror mode](screenshot-mirror.png)
 
-SUPPORT US
-FrostCap Teleprompter stays free thanks to people like you.
-- Subscribe on YouTube: https://www.youtube.com/channel/UC48385f96Y1xlRSCr3qEplg?sub_confirmation=1
-- Visit our website:    https://frostcaptech.com
+## Requirements
 
-WHAT IS NEW IN 1.0.2
-- The "works inside other apps" shortcuts are now Ctrl+Alt (Space, Up, Down, Left), and they only work while the prompter is open. Before, Ctrl+Shift+arrows stopped text selection working in other apps.
-- Pressing Space during the 3, 2, 1 countdown now starts right away.
-- "Flip upside down" now keeps the line you are reading on the reading line. The countdown is mirrored too.
-- "Always on top" and "Clean window" now change right away, without closing the prompter.
-- You can drop a .txt or .docx file on the script box to open it.
-- Some text files saved by old Windows apps no longer open as strange characters.
-- Cancelling "Custom colors" keeps your old colors.
-- If a window was on a screen you unplugged, it now opens on your main screen.
+Windows 10 or 11, 64-bit. About 90 MB of disk space.
 
-WHAT IS NEW IN 1.0.1
-- Fixed: closing the prompter window now takes you back to the main window, instead of closing the whole app.
-- Just run the new setup. It replaces the old version and keeps your settings.
+## Privacy
+
+FrostCap Teleprompter works fully offline. It doesn't collect or send any data. Your scripts stay on your PC.
+
+## Support us
+
+FrostCap Teleprompter is free for life. If it helps you, please **[subscribe to FrostCap Tech on YouTube](https://www.youtube.com/channel/UC48385f96Y1xlRSCr3qEplg?sub_confirmation=1)** and visit **[frostcaptech.com](https://frostcaptech.com)** for more free tools, like [FrostCap Recorder](https://github.com/lahore3dstudio/frostcap-recorder).
+
+---
+Free software by FrostCap Tech. See [LICENSE.txt](LICENSE.txt).
