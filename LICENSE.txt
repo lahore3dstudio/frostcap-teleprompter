@@ -1,0 +1,21 @@
+FrostCap Teleprompter - Free Software License
+
+Copyright (c) 2026 FrostCap Tech. All rights reserved.
+
+FrostCap Teleprompter is free for personal and commercial use, for life.
+There is no payment, no subscription, no sign-up and no watermark.
+
+You may:
+- Install and use this software on any number of your own computers.
+- Use it to make videos, presentations, lessons and any other content, including content you earn money from.
+
+You may not:
+- Sell this software, or charge anyone money for it.
+- Change this software and share the changed copy as your own.
+- Pretend that you made this software.
+
+Privacy: FrostCap Teleprompter works fully offline. It does not collect or send any of your data. Your scripts stay on your computer.
+
+This software is given "as is", without any warranty. FrostCap Tech is not responsible for any loss or damage from using it.
+
+Website: https://frostcaptech.com
